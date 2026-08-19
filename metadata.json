@@ -1,0 +1,6 @@
+{
+  "name": "BAC AI Teacher",
+  "description": "Algerian 3AS Baccalaureate AI Teacher application with comprehensive Eddirasa knowledge base, interactive lessons, RAG tutor modes, offline study modules, quizzes, progress tracking, and study groups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
